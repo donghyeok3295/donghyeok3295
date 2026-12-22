@@ -6,14 +6,26 @@
 - 군산대학교 소프트웨어학과 (2028.02 졸업 예정)
 - 관심 분야: 데이터 파이프라인, DB 모델링, 백엔드 API
 
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:donghyeok3295@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=notion&logoColor=white)](https://carbonated-engineer-988.notion.site/80fdf7249fc38306b1c901f777fd53e5)
+
 ## Tech Stack
 
-| 분야 | 기술 |
-|---|---|
-| Backend | Python, FastAPI, Node.js / Express, RESTful API 설계 |
-| Data | MySQL, SQLAlchemy, pandas, RDF / SPARQL, SKOS 온톨로지, OpenRefine |
-| ML | PyTorch, scikit-learn, KcELECTRA 파인튜닝, LLM API (Gemini) |
-| Etc | Linux, Git, Next.js / TypeScript |
+**Backend**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+
+**Data**
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![RDF / SPARQL](https://img.shields.io/badge/RDF%20%2F%20SPARQL-0C479C?style=flat-square) ![SKOS](https://img.shields.io/badge/SKOS-5C6BC0?style=flat-square)
+
+**ML**
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![KcELECTRA](https://img.shields.io/badge/KcELECTRA-6E56CF?style=flat-square)
+
+**Etc**
+
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 
 ## Projects
 
@@ -34,8 +46,3 @@
 - 2026.06, 2025.11 한국정보기술학회 학술대회 논문 2편 **제1저자**, 대학생 논문경진대회 우수논문상(동상) 2회
 - 특허 출원 2건 (공동 발명자 포함)
 - 자격: ADsP, 리눅스마스터 2급
-
-## Contact
-
-- Email: donghyeok3295@gmail.com
-- Portfolio: https://carbonated-engineer-988.notion.site/80fdf7249fc38306b1c901f777fd53e5
